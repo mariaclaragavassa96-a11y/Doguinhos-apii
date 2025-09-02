@@ -1,0 +1,19 @@
+{
+  "dogs": [
+    {
+      "nome": "Rex risonho",
+      "imagem": "https://i.imgur.com/4AiXzf8.jpeg",
+      "frase": "Quando ouço o pacote de ração abrindo 😆"
+    },
+    {
+      "nome": "Bolinha",
+      "imagem": "https://i.imgur.com/VXW2t91.jpeg",
+      "frase": "Eu tentando fingir que não comi o chinelo 🩴🤣"
+    },
+    {
+      "nome": "Luna",
+      "imagem": "https://i.imgur.com/9zQZ8ZL.jpeg",
+      "frase": "Quando meu humano fala 'passeio' 🚶🐕"
+    }
+  ]
+}
